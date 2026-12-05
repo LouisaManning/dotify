@@ -1,0 +1,49 @@
+@import url("grid.css");
+@import url("nav.css");
+@import url("images.css");
+
+:root {
+  --background: #DDEFFA;
+  --text: #3A2A2E;
+  --accent: #8E3B54;
+}
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  color: var(--accent);
+}
+#secondary {
+  background: #FFFAFB;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.5em;
+  }
+.plain-list {
+  list-style: none;
+  padding: 0;
+}
+.plain-list li {
+  margin-bottom: 1em;
+}
+a {
+  color: var(--accent);
+}
+#secondary h4 {
+  margin-top: 0;
+}
+.small-print {
+  font-size: 0.85em;
+}
+#primary h4 {
+  clear: both;
+}
+#footer { 
+  border-top: 1px solid var(--accent); 
+  margin-top: 2em; 
+  padding-top: 1em; 
+}
+
