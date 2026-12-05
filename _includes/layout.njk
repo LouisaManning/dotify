@@ -15,6 +15,9 @@
       href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css"
     />
     <script src="/js/bulma.js"></script>
+    {% if script %}
+    <script src="{{ script }}"></script>
+    {% endif %}
   </head>
   <body>
     {% include "nav.njk" %}
